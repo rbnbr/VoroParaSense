@@ -35,9 +35,8 @@ For the supplemental material:
 - [examples/notebooks/plot_examples/runtime_experiments_2.ipynb](examples/notebooks/plot_examples/runtime_experiments_2.ipynb) used to generate [Figure 3, 4](https://doi.org/10.1111/cgf.70122)
 - [examples/notebooks/plot_examples/bandwidth_experiments.ipynb](examples/notebooks/plot_examples/bandwidth_experiments.ipynb) used to generate [Figure 5 - 15](https://doi.org/10.1111/cgf.70122)
 
-#### Warning
+#### Note
 This package uses a fork of the pyclustering library with a [customized cluster update](https://github.com/rbnbr/pyclustering/releases/tag/0.10.1.2-custom-cluster-update) method.
-Do not use that version for regular k-Means but refer to the original [pyclustering](https://github.com/annoviko/pyclustering) implementation instead. 
 
 ## Examples
 - To run the Python files example in the ./examples/ directory, go to the directory via `cd examples` and then run `python ./the_example_to_run.py`
